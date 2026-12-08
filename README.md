@@ -1,3 +1,5 @@
 # news
 
-A simple responsive news page for KTWNumberMod.
+For KTWNumberMod news
+
+

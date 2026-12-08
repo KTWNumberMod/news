@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up | KTWNumberMod News</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar"><div class="header-inner"><a href="index.html">KTWNumberMod</a><nav class="auth-links" aria-label="Account"><a href="signin.html">Sign In</a><a href="profile.html">Profile</a></nav></div></header>
+    <main class="form-main">
+      <section class="form-card">
+        <h1>Create an account</h1>
+        <form id="signup-form">
+          <label for="name">Display name</label>
+          <input id="name" name="name" type="text" autocomplete="name" maxlength="60" required />
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required />
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" autocomplete="new-password" minlength="8" required />
+          <p class="form-message" role="status" aria-live="polite"></p>
+          <button type="submit">Sign Up</button>
+        </form>
+        <p>Already registered? <a href="signin.html">Sign in</a>.</p>
+        <p class="notice">This static-site demo keeps accounts in this browser only. It is not secure production authentication.</p>
+      </section>
+    </main>
+  </body>
+</html>
